@@ -1,0 +1,14 @@
+# Cadence databases and bulky outputs
+*.inn.dat/
+*.inv.dat/
+*.dat/
+*.spef
+*.sdf
+*.btarpt
+innovus_temp_*/
+*.log
+*.logv
+*.cmd
+.encrc
+*.swp
+__pycache__/
