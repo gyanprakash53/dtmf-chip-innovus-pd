@@ -1,0 +1,28 @@
+# CTS statistics excerpt (run4.log, clock_opt_design final state)
+Clock DAG stats after update timingGraph:
+  cell counts      : b=13, i=0, icg=0, dcg=0, l=0, total=13
+  sink counts      : regular=546, enable_latch=0, load_capacitance=0, antenna=0, node_sink=0, port=0, total=546
+  misc counts      : r=6, pp=0, mci=0
+  cell areas       : b=661.954um^2, i=0.000um^2, icg=0.000um^2, dcg=0.000um^2, l=0.000um^2, total=661.954um^2
+  cell capacitance : b=0.235pF, i=0.000pF, icg=0.000pF, dcg=0.000pF, l=0.000pF, total=0.235pF
+  sink capacitance : total=2.182pF, avg=0.004pF, sd=0.016pF, min=0.002pF, max=0.229pF
+  wire capacitance : top=0.000pF, trunk=0.045pF, leaf=1.079pF, total=1.124pF
+  wire lengths     : top=0.000um, trunk=337.140um, leaf=7991.365um, total=8328.505um
+  hp wire lengths  : top=0.000um, trunk=311.690um, leaf=3297.040um, total=3608.730um
+Clock DAG net violations after update timingGraph: none
+Clock DAG primary half-corner transition distribution after update timingGraph:
+  Trunk : target=0.372ns count=8 avg=0.204ns sd=0.111ns min=0.079ns max=0.341ns {4 <= 0.223ns, 2 <= 0.298ns, 1 <= 0.335ns, 1 <= 0.353ns, 0 <= 0.372ns}
+  Leaf  : target=0.372ns count=11 avg=0.244ns sd=0.066ns min=0.149ns max=0.312ns {4 <= 0.223ns, 3 <= 0.298ns, 4 <= 0.335ns, 0 <= 0.353ns, 0 <= 0.372ns}
+Clock DAG library cell distribution after update timingGraph {count}:
+   Bufs: CLKBUFX20: 3 CLKBUFX16: 1 CLKBUFX12: 6 CLKBUFX3: 3 
+Primary reporting skew groups after update timingGraph:
+  skew_group vclk1/common: insertion delay [min=0.450, max=0.491, avg=0.477, sd=0.010, skn=-0.839, kur=0.081], skew [0.041 vs 0.169], 100% {0.450, 0.491} (wid=0
+Skew group summary after update timingGraph:
+  skew_group vclk1/common: insertion delay [min=0.450, max=0.491, avg=0.477, sd=0.010, skn=-0.839, kur=0.081], skew [0.041 vs 0.169], 100% {0.450, 0.491} (wid=0
+  skew_group vclk2/common: insertion delay [min=0.249, max=0.366, avg=0.345, sd=0.034, skn=-1.964, kur=2.039], skew [0.117 vs 0.169], 100% {0.249, 0.366} (wid=0
+Logging CTS constraint violations...
+  No violations found.
+Logging CTS constraint violations done.
+Tidy Up And Update Timing done. (took cpu=0:00:00.6 real=0:00:00.6)
+Runtime done. (took cpu=0:00:21.8 real=0:00:23.9)
+Runtime Summary
