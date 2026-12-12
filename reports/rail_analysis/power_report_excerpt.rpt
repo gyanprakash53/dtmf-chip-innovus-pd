@@ -1,0 +1,60 @@
+*----------------------------------------------------------------------------------------
+*	Innovus 25.11-s102_1 (64bit) 08/27/2025 13:03 (Linux 4.18.0-305.el8.x86_64)
+*	
+*
+* 	Date & Time:	2026-Dec-02 13:20:24 (2026-Dec-02 07:50:24 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: DTMF_CHIP
+*
+*	Liberty Libraries used: 
+*	        dtmf_view_setup: ../lib/pllclk_slow.lib
+*	        dtmf_view_setup: ../lib/ram_128x16A_slow_syn.lib
+*	        dtmf_view_setup: ../lib/ram_256x16A_slow_syn.lib
+*	        dtmf_view_setup: ../lib/rom_512x16A_slow_syn.lib
+*	        dtmf_view_setup: ../lib/slow.lib
+*	        dtmf_view_setup: ../lib/tpz973gwc-lite_slow.lib
+*
+*	Power Domain used: 
+*              Rail:        VDD      Voltage:       1.62 
+*
+*       Power View : dtmf_view_setup
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: N.A.
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       Temperature = 125 
+*
+*       report_power -outfile ./run1/DTMF_CHIP.rpt -rail_analysis_format VS
+*
+-----------------------------------------------------------------------------------------
+Cell                            Internal   Switching       Total     Leakage   Cell
+                                   Power       Power       Power       Power   Name
+--------------------------------------------------------------------------------------
+DTMF_INST/ARB_INST/ROM_512x16_0_INST      54.53    0.002996       54.53           0  rom_512x16A
+DTMF_INST/RAM_256x16_TEST_INST/RAM_256x16_INST      7.435     0.01997       7.455           0  ram_256x16A
+DTMF_INST/RAM_128x16_TEST_INST/RAM_128x16_INST      7.404      0.0129       7.416           0  ram_128x16A
+IOPADS_INST/Pscanout2op             1.06           0        1.06           0  PDO04CDG
+IOPADS_INST/Ptdspop09              1.024           0       1.024           0  PDO04CDG
+IOPADS_INST/Ptdspop08              1.023           0       1.023           0  PDO04CDG
+IOPADS_INST/Ptdspop05              1.021           0       1.021           0  PDO04CDG
+IOPADS_INST/Ptdspop03             0.8366           0      0.8366           0  PDO04CDG
+IOPADS_INST/Ptdspop13             0.8354           0      0.8354           0  PDO04CDG
