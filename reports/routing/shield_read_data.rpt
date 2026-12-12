@@ -1,0 +1,22 @@
+-------------------------------------------------------------------------------
+Name     : Shielded net name
+Length   : Shielded net length
+Shield   : Total length of shielding wire
+Ratio    : Average shielding ratio
+-------------------------------------------------------------------------------
+Name          Length    Shield    Ratio   
+                                         Layer:      Length     Shield  Ratio
+-------------------------------------------------------------------------------
+DTMF_INST/TDSP_CORE_INST/read_data:
+               172.0     243.6    0.708
+                                         Metal1:        2.0        3.1  0.775
+                                         Metal2:      148.2      197.0  0.664
+                                         Metal3:       21.8       43.6  1.000
+-------------------------------------------------------------------------------
+
+ Average ratio:                   0.708
+                                         Metal1:          2.0        3.1  0.775
+                                         Metal2:        148.2      197.0  0.664
+                                         Metal3:         21.8       43.6  1.000
+
+

@@ -1,0 +1,161 @@
+# NanoRoute excerpts from run5.log (pass 1 = shielded net only, pass 2 = all nets, then post-route ECO)
+
+## Pass 1 summary
+#  Metal3 ( 3H) |       4146|  367|
+#  Metal4 ( 4V) |       3083|    0|
+#  Metal5 ( 5H) |          0|    0|
+#  Metal6 ( 6V) |          0|    0|
+#---------------+-----------+-----+
+#  Total        |       8499| 1419|
+#---------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 3816 um.
+#Total number of DRC violations = 0
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#
+#
+#Total number of nets with non-default rule or having extra spacing = 21
+#
+#  Routing Statistics
+#
+#---------------+-----------+-----+
+#  Layer        | Length(um)| Vias|
+#---------------+-----------+-----+
+#  Metal1 ( 1H) |          2|  578|
+#  Metal2 ( 2V) |       1268|  474|
+#  Metal3 ( 3H) |       4146|  367|
+#  Metal4 ( 4V) |       3083|    0|
+#  Metal5 ( 5H) |          0|    0|
+#  Metal6 ( 6V) |          0|    0|
+#---------------+-----------+-----+
+#  Total        |       8499| 1419|
+#---------------+-----------+-----+
+#
+# Total half perimeter of net bounding box: 3816 um.
+#Total number of DRC violations = 0
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#
+
+## Pass 2 DRC / antenna summary
+#  Metal2 ( 2V) |      93615| 14438|       4998  ( 34.6%)|       9440  ( 65.4%)|
+#  Metal3 ( 3H) |      97155|  3659|       1472  ( 40.2%)|       2187  ( 59.8%)|
+#  Metal4 ( 4V) |      51548|   854|        198  ( 23.2%)|        656  ( 76.8%)|
+#  Metal5 ( 5H) |      25480|   188|         40  ( 21.3%)|        148  ( 78.7%)|
+#  Metal6 ( 6V) |      15609|     0|          0  (  0.0%)|          0  (  0.0%)|
+#---------------+-----------+------+---------------------+---------------------+
+#  Total        |     310280| 41135|      16077  ( 39.1%)|      25058  ( 60.9%)|
+#---------------+-----------+------+---------------------+---------------------+
+#
+# Total half perimeter of net bounding box: 264865 um.
+#Total number of DRC violations = 6
+#Cpu time = 00:00:14
+#Elapsed time = 00:00:14
+#Increased memory = 15.54 (MB)
+#Total memory = 3245.65 (MB)
+#Peak memory = 3287.45 (MB)
+#---------+------+-------+
+#  -      | Short| Totals|
+#---------+------+-------+
+#  Metal1 |     0|      0|
+#  Metal2 |     6|      6|
+#  Totals |     6|      6|
+#---------+------+-------+
+#
+#cpu time = 00:00:02, elapsed time = 00:00:02, memory = 3250.97 (MB), peak = 3288.51 (MB)
+#CELL_VIEW DTMF_CHIP,init has 6 DRC violations
+#Total number of DRC violations = 6
+#Total number of process antenna violations = 36
+#Total number of net violated process antenna rule = 35
+#Post Route wire spread is done.
+#Bottom routing layer index=1(Metal1), bottom routing layer for shielding=1(Metal1), bottom shield layer=1(Metal1) top shield layer=6(Metal6)
+#shield_bottom_stripe_layer=1(Metal1), shield_top_stripe_layer=6(Metal6)
+#pin_access_rlayer=2(Metal2) num_routing_layer=6 top_routing_layer=6 top_ripin_layer=6
+#shield_top_dpt_rlayer=-1 top_rlayer=6 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+#enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+#-------------------------------------------------------------------------------
+#
+#	Shielding Summary
+#-------------------------------------------------------------------------------
+#Primary shielding net(s): VDD 
+#Opportunistic shielding net(s): VSS 
+#
+#Number of nets with shield attribute: 1
+#Number of nets reported: 1
+#Number of nets without shielding: 0
+#Average ratio                   : 0.708
+#
+#Name   Average Length     Shield    Ratio
+#Metal1:           2.0        3.1     0.775
+#Metal2:         148.2      197.0     0.664
+#Metal3:          21.8       43.6     1.000
+#-------------------------------------------------------------------------------
+#Bottom shield layer (Metal1) and above: 
+#Average (BotShieldLayer) ratio  : 0.708
+#
+#Name    Actual Length     Shield    Ratio
+#Metal1:           2.0        3.1     0.775
+#Metal2:         148.2      197.0     0.664
+#Metal3:          21.8       43.6     1.000
+#-------------------------------------------------------------------------------
+#No preferred routing layer range specified
+#Total number of nets with non-default rule or having extra spacing = 21
+#
+#  Routing Statistics
+#
+#---------------+-----------+------+---------------------+---------------------+
+#  Layer        | Length(um)|  Vias|           Single-cut|            Multi-cut|
+
+## After post-route ECO
+#  Metal2 |     6|      6|
+#  Totals |     6|      6|
+#---------+------+-------+
+#
+#cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3473.28 (MB), peak = 3626.21 (MB)
+#CELL_VIEW DTMF_CHIP,init has 6 DRC violations
+#Total number of DRC violations = 6
+#Total number of process antenna violations = 36
+#Total number of net violated process antenna rule = 35
+#Post Route wire spread is done.
+#Bottom routing layer index=1(Metal1), bottom routing layer for shielding=1(Metal1), bottom shield layer=1(Metal1) top shield layer=6(Metal6)
+#shield_bottom_stripe_layer=1(Metal1), shield_top_stripe_layer=6(Metal6)
+#pin_access_rlayer=2(Metal2) num_routing_layer=6 top_routing_layer=6 top_ripin_layer=6
+#shield_top_dpt_rlayer=-1 top_rlayer=6 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+#enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+#-------------------------------------------------------------------------------
+#
+#	Shielding Summary
+#-------------------------------------------------------------------------------
+#Primary shielding net(s): VDD 
+#Opportunistic shielding net(s): VSS 
+#
+#Number of nets with shield attribute: 1
+#Number of nets reported: 1
+#Number of nets without shielding: 0
+#Average ratio                   : 0.708
+#
+#Name   Average Length     Shield    Ratio
+#Metal1:           2.0        3.1     0.775
+#Metal2:         148.2      197.0     0.664
+#Metal3:          21.8       43.6     1.000
+#-------------------------------------------------------------------------------
+#Bottom shield layer (Metal1) and above: 
+#Average (BotShieldLayer) ratio  : 0.708
+#
+#Name    Actual Length     Shield    Ratio
+#Metal1:           2.0        3.1     0.775
+#Metal2:         148.2      197.0     0.664
+#Metal3:          21.8       43.6     1.000
+#-------------------------------------------------------------------------------
+#No preferred routing layer range specified
+#Total number of nets with non-default rule or having extra spacing = 29
+#
+#  Routing Statistics
+#
+#---------------+-----------+------+---------------------+---------------------+
+#  Layer        | Length(um)|  Vias|           Single-cut|            Multi-cut|
+#---------------+-----------+------+---------------------+---------------------+
+#  Metal1 ( 1H) |      26936| 22207|       9568  ( 43.1%)|      12639  ( 56.9%)|
+#  Metal2 ( 2V) |      94557| 14723|       5190  ( 35.3%)|       9533  ( 64.7%)|
+#  Metal3 ( 3H) |      99100|  3725|       1519  ( 40.8%)|       2206  ( 59.2%)|
