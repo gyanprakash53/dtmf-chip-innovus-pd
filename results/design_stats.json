@@ -1,0 +1,21 @@
+{
+  "design": "DTMF_CHIP",
+  "technology": "TSMC 180 nm, 6 metal layers (tsm3site rows)",
+  "tool": "Cadence Innovus 25.11-s102_1",
+  "dbu_per_um": 2000,
+  "die_um": [1511.96, 1512.12],
+  "io_box_um": [[235.0, 235.0], [1276.96, 1277.12]],
+  "core_box_um": [[335.28, 335.44], [1176.96, 1177.12]],
+  "core_area_um2": 708423,
+  "std_cells": 5906,
+  "hard_macros": {"count": 4, "cells": ["pllclk", "ram_128x16A", "ram_256x16A", "rom_512x16A"]},
+  "io_instances": 71,
+  "nets": 6467,
+  "primary_io": {"inputs": 28, "outputs": 29},
+  "areas_um2": {"std_cells": 133841.03, "macros": 293649.33, "io_pads": 850700.0},
+  "sequential_cells": 178,
+  "scan": {"chains": 2, "scan_bits": 540},
+  "clocks": {"vclk1_period_ns": 7, "vclk2_period_ns": 14, "uncertainty_ns": 0.25, "vclk1_source_latency_ns": 2.0},
+  "cts": {"roots": 6, "sinks": 546, "skew_groups": 2, "clock_buffers": 13, "clock_wire_um": 8328.5, "skew_vclk1_ns": 0.041, "skew_vclk2_ns": 0.117, "skew_target_ns": 0.169},
+  "final_route": {"wire_length_um": 315567, "vias": 41699, "multi_cut_pct": 60.4, "drc_shorts": 6, "antenna_violations": 36, "setup_wns_ns": 0.006, "hold_wns_ns": -0.028, "hold_failing_paths": 13}
+}

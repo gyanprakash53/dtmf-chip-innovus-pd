@@ -1,0 +1,6 @@
+file,command,mode,wns_ns,tns_ns,violating_paths,density_pct
+postcts_optDesign_hold.summary.rpt,optDesign -postCTS -hold,Hold,-0.013,-0.028,4,52.132
+postcts_optDesign_setup_only.summary.rpt,optDesign -postCTS -setup,Setup,0.013,0.000,0,48.852
+postroute_optDesign_hold.summary.rpt,optDesign -postRoute -setup -hold,Hold,-0.028,-0.112,13,49.508
+postroute_optDesign_setup.summary.rpt,optDesign -postRoute -setup -hold,Setup,0.006,0.000,0,49.508
+prects_timeDesign_setup.summary.rpt,timeDesign -preCTS,Setup,0.001,0.000,0,48.601

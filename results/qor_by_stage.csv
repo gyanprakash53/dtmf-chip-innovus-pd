@@ -1,0 +1,9 @@
+stage,command,setup_wns_ns,setup_tns_ns,hold_wns_ns,hold_tns_ns,hold_failing_paths,density_pct,notes
+place_opt start,place_opt_design,-2.580,-11.495,,,,48.66,initial summary before pre-CTS optimisation
+place_opt end,place_opt_design,0.008,0.000,,,,48.601,after reclaim and legalisation
+pre-CTS timing,timeDesign -preCTS,0.001,0.000,-1.969,-115.003,72,48.601,hold read from Timing Debug (report_timing -early); ideal clocks
+post-CTS timing,timeDesign -postCTS / -postCTS -hold,0.016,0.000,-1.987,-114.191,72,48.855,13 clock buffers added; propagated clocks
+post-CTS hold fix,optDesign -postCTS -hold,0.003,0.000,-0.013,-0.028,4,52.132,409 delay cells added; 183 cells resized
+post-CTS setup-only opt,optDesign -postCTS -setup,0.013,0.000,,,,48.852,hold not re-checked; density fell back (hold buffers probably reclaimed)
+post-route timing,timeDesign -postRoute (-hold),0.006,0.000,-0.211,-8.886,139,48.852,restored postCTSopt checkpoint; OCV enabled
+post-route opt,optDesign -postRoute -setup -hold,0.006,0.000,-0.028,-0.112,13,49.508,123 hold cells added; 6 DRC shorts and 36 antenna violations remain

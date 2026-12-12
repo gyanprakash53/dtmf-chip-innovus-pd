@@ -1,0 +1,7 @@
+layer,direction,wire_length_um,vias_above,single_cut_vias,multi_cut_vias
+Metal1,H,26936,22207,9568,12639
+Metal2,V,94557,14723,5190,9533
+Metal3,H,99100,3725,1519,2206
+Metal4,V,52775,856,201,655
+Metal5,H,26413,188,40,148
+Metal6,V,15786,0,0,0
