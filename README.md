@@ -8,7 +8,7 @@
 
 A complete physical-design implementation of a **DTMF (dual-tone multi-frequency) receiver** with memories, a PLL and a pad ring, carried from a gate-level netlist to a routed layout in **Cadence Innovus**: floorplan, power grid, rail analysis, placement, clock tree synthesis, hold closure, shielded detail routing and physical verification. Each stage has a Tcl script, measured results, a screenshot from the tool and an engineering write-up.
 
-![Flow](results/charts/flow_overview.png)
+![Flow](results/charts/flow_status.png)
 
 ---
 
