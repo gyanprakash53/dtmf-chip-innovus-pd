@@ -16,7 +16,7 @@ A complete physical-design implementation of a **DTMF (dual-tone multi-frequency
 
 DTMF_CHIP decodes the two-tone signals used by telephone keypads. The core is a 32-bit signal-processing datapath with its own memories, a serial (SPI) interface, a digit register, test-control logic with scan, and an on-chip PLL, surrounded by a 71-instance pad ring. The project is based on the Cadence *Innovus Block Implementation* training design.
 
-![Block diagram](results/charts/design_block_diagram.png)
+![Block diagram](results/charts/make_charts.py)
 
 | Parameter | Value |
 |---|---|
